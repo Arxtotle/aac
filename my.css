@@ -1,0 +1,153 @@
+body {
+  background-color: #090c10;
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+.site-nav {
+  background-color: rgba(9, 12, 16, 0.92);
+  backdrop-filter: blur(6px);
+}
+.site-nav .nav-link {
+  color: #cbd5e1;
+  font-weight: 600;
+}
+.site-nav .nav-link:hover,
+.site-nav .nav-link:focus-visible {
+  color: #fff;
+}
+.site-nav .nav-link.active {
+  color: #60a5fa;
+}
+
+/* Hero Banner */
+.box1 {
+  min-height: 300px;
+  background-color: rgba(39, 39, 19, 0.867);
+  background-image:
+    linear-gradient(rgb(37, 34, 34), rgba(203, 133, 133, 0.319)),
+    url("Screenshot 2026-12-07 183720.png");
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: multiply;
+}
+.cursor-light {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  background: radial-gradient(
+    350px circle at var(--x, 50%) var(--y, 50%),
+    rgba(59, 130, 246, 0.28),
+    transparent 80%
+  );
+  z-index: 1;
+}
+.name1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  border: 1px solid transparent;
+  width: fit-content;
+  background-color: transparent;
+  box-shadow: 0 0 0 transparent;
+  transition: all 12s ease;
+  padding: 30px;
+}
+.name1:hover {
+  transition: all 1s ease;
+  box-shadow: 8px 1px 20px blue;
+  background-color: black;
+}
+.image {
+  height: 300px;
+  width: 250px;
+  object-fit: cover;
+  max-width: 100%;
+}
+
+/* Cards */
+.cover-card {
+  background-color: #11161f;
+}
+.cover-label {
+  letter-spacing: 1.5px;
+  color: #60a5fa;
+}
+.cover-summary {
+  max-width: 760px;
+  color: #cbd5e1;
+}
+.highlight-item {
+  background-color: #0b0f16;
+}
+.tag {
+  background-color: #0b0f16;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #cbd5e1;
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+/* Media + skills */
+.pic-block {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  flex-shrink: 0;
+  background: #11161f;
+}
+.media-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background: #11161f;
+}
+.progress {
+  height: 6px;
+  background: #1b2330;
+}
+.progress-bar {
+  background: #60a5fa;
+}
+.filter-btn:focus-visible,
+.nav-link:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+.skill-card.hidden {
+  display: none;
+}
+
+/* Timeline (Experience, Achievements) */
+.timeline {
+  border-left: 2px solid #60a5fa;
+  padding-left: 1.5rem;
+}
+.timeline li {
+  position: relative;
+  padding: 0 0 1.5rem;
+}
+.timeline li:last-child {
+  padding-bottom: 0;
+}
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -1.95rem;
+  top: 0.35rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  background: #60a5fa;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .name1,
+  .name1:hover,
+  .cursor-light {
+    transition: none;
+  }
+}
